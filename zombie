@@ -1,0 +1,5 @@
+
+#!/bin/bash
+
+echo "☠️  Zombie Processes:"
+ps -eo pid,ppid,stat,cmd | grep -w Z

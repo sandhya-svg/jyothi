@@ -1,0 +1,5 @@
+sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat-stable/jenkins.repo
+sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
+yum install git maven jenkins -y
+systemctl start jenkins
+systemctl status jenkins
